@@ -25,8 +25,9 @@ requirements:
   run:
     - python >={{ python_min }}
     - darkdetect
-    - pyshortcuts >=1.9.6
-    - wxpython >=4.2.2
+    - pyshortcuts >=1.9.12
+    - wxpython >=4.2.4
+    - packaging >=26.2
 
 test:
   requires:
