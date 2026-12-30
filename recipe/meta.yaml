@@ -1,6 +1,5 @@
 {% set name = "wxutils" %}
 {% set version = "2026.4.0" %}
-{% set python_min = "3.10" %}
 
 package:
   name: {{ name|lower }}
@@ -12,22 +11,22 @@ source:
 
 build:
   noarch: python
-  number: 0
+  number: 1
   script: {{ PYTHON }} -m pip install . -vv
 
 requirements:
   host:
-    - python >={{ python_min }}
+    - python {{ python_min }}
     - pip
     - setuptools >=45
-    - wheel
     - setuptools_scm >=6.2
+    - wheel
   run:
     - python >={{ python_min }}
     - darkdetect
+    - packaging >=26.2
     - pyshortcuts >=1.9.12
     - wxpython >=4.2.4
-    - packaging >=26.2
 
 test:
   requires:
