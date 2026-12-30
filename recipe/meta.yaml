@@ -19,14 +19,14 @@ requirements:
     - python {{ python_min }}
     - pip
     - setuptools >=45
-    - wheel
     - setuptools_scm >=6.2
+    - wheel
   run:
     - python >={{ python_min }}
     - darkdetect
+    - packaging >=26.2
     - pyshortcuts >=1.9.12
     - wxpython >=4.2.4
-    - packaging >=26.2
 
 test:
   requires:
