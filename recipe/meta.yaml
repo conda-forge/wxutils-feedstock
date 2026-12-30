@@ -11,7 +11,7 @@ source:
 
 build:
   noarch: python
-  number: 1
+  number: 2
   script: {{ PYTHON }} -m pip install . -vv
 
 requirements:
@@ -24,6 +24,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - darkdetect
+    - jeepney
     - packaging >=26.2
     - pyshortcuts >=1.9.12
     - wxpython >=4.2.4
@@ -34,6 +35,8 @@ test:
     - pip
   imports:
     - wxutils
+  commands:
+    - pip check
 
 about:
   home: https://github.com/newville/wxutils
